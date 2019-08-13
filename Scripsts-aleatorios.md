@@ -1,0 +1,1 @@
+**Scripsts aleatorios para diversas situações e configurações**
