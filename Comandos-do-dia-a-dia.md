@@ -14,3 +14,6 @@
 **Exibir informações da interface do IP**<br>
 -- netsh interface ip show config 
 
+**Obter o DNS de um site**<br>
+-- nslookup [Site]
+
