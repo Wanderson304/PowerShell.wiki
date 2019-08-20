@@ -1,5 +1,11 @@
 **Comandos do dia a dia**
 
+Obs:<br>
+
+- As palavras entre colchetes devem ser substituídas pelas informações do seu sistema.<br>
+- Os colchetes não fazem parte do código.<br>
+- Os -- (Os traços iniciais não fazem parte do código)<br>
+
 **REDES**
 
 **Informações do adaptador de redes**<br>
@@ -17,3 +23,6 @@
 **Obter o DNS de um site**<br>
 -- nslookup [Site]
 
+**Limpar o IP da conexão atual e adicionar um aleatório**<br>
+-- ipconfig /release <br>
+-- ipconfig /renew <br>
