@@ -26,3 +26,8 @@ Obs:<br>
 **Limpar o IP da conexão atual e adicionar um aleatório**<br>
 -- ipconfig /release <br>
 -- ipconfig /renew <br>
+
+**Exibir o DNS de um determinado endereço**
+-- nslookup [endereço do site]<br>
+
+
