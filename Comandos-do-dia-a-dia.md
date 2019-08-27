@@ -27,7 +27,7 @@ Obs:<br>
 -- ipconfig /release <br>
 -- ipconfig /renew <br>
 
-**Exibir o DNS de um determinado endereço**
+**Exibir o DNS de um determinado endereço**<br>
 -- nslookup [endereço do site]<br>
 
 
