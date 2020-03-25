@@ -44,3 +44,14 @@ Get-NetTCPConnection | ? RemotePort -eq 80 | FT –Autosize
 
 **14. Visualizar somente as conexões de rede cujo endereço IP remoto seja diferente de 0.0.0.0:** <br>
 Get-NetTCPConnection | ? RemoteAddress -notlike 0.0.0.0 | FT –Autosize
+
+**Outros comandos**
+
+Get-NetAdapter <br>
+Restart-NetAdapter <br>
+Get-NetIPInterface <br>
+Get-NetIPAddress <br>
+Get-NetRoute <br>
+Get-NetConnectionProfile <br>
+Get-DNSClientCache <br>
+Get-DNSClientServerAddress <br>
