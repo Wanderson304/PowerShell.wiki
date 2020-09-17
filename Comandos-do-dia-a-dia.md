@@ -30,6 +30,9 @@ Obs:<br>
 **Exibir o DNS de um determinado endereço**<br>
 -- nslookup [endereço do site]<br>
 
+**Exibir os processos de um aplicativo** <br>
+-- Get-Process
+
 
 
 
