@@ -2,6 +2,8 @@
 **Redes**
 
 [14 exemplos de Comandos de Rede no PowerShell](http://www.bosontreinamentos.com.br/windows-powershell/14-exemplos-de-comandos-de-rede-no-windows-powershell/) <br>
+[CMDLET: Como gerenciar interface de rede via PowerShell no Windows](https://www.profissionaisti.com.br/cmdlet-como-gerenciar-interface-de-rede-via-powershell-no-windows/) <br>
+[Executando tarefas de redes com PowerShell](https://docs.microsoft.com/pt-br/powershell/scripting/samples/performing-networking-tasks?view=powershell-7) <br>
 
 **1. Visualizar as configurações de rede atuais dos adaptadores <br>**
 Get-NetIPConfiguration
@@ -56,5 +58,3 @@ Get-NetConnectionProfile <br>
 Get-DNSClientCache <br>
 Get-DNSClientServerAddress <br>
 
-[CMDLET: Como gerenciar interface de rede via PowerShell no Windows](https://www.profissionaisti.com.br/cmdlet-como-gerenciar-interface-de-rede-via-powershell-no-windows/) <br>
-[Executando tarefas de redes com PowerShell](https://docs.microsoft.com/pt-br/powershell/scripting/samples/performing-networking-tasks?view=powershell-7) <br>
