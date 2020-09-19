@@ -55,3 +55,5 @@ Get-NetRoute <br>
 Get-NetConnectionProfile <br>
 Get-DNSClientCache <br>
 Get-DNSClientServerAddress <br>
+
+[CMDLET: Como gerenciar interface de rede via PowerShell no Windows](https://www.profissionaisti.com.br/cmdlet-como-gerenciar-interface-de-rede-via-powershell-no-windows/) <br>
