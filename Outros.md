@@ -5,3 +5,4 @@
 [Como atualizar o Windows POwerShell](https://www.tenforums.com/tutorials/151734-how-install-powershell-7-0-windows-7-windows-8-windows-10-a.html) <br>
 [Arquivos de atualização](https://github.com/PowerShell/PowerShell/releases/tag/v7.0.3) <br>
 [Atualização para o Windows Management Framework 5.1 para Windows 8.1 e do Windows Server 2012 R2](https://support.microsoft.com/pt-br/help/3191564/update-for-windows-management-framework-5-1-for-windows-8-1-and-window) <br>
+[Descubra o poder do Windows powershell](https://docplayer.com.br/10877486-Descubra-o-poder-do-windows-powershell.html) <br>
