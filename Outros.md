@@ -6,3 +6,4 @@
 [Arquivos de atualização](https://github.com/PowerShell/PowerShell/releases/tag/v7.0.3) <br>
 [Atualização para o Windows Management Framework 5.1 para Windows 8.1 e do Windows Server 2012 R2](https://support.microsoft.com/pt-br/help/3191564/update-for-windows-management-framework-5-1-for-windows-8-1-and-window) <br>
 [Descubra o poder do Windows Powershell](https://docplayer.com.br/10877486-Descubra-o-poder-do-windows-powershell.html) <br>
+[Alterar nome do computador via PowerShell](https://www.profissionaisti.com.br/windows-powershell-alterando-nome-do-servidor/) <br>
