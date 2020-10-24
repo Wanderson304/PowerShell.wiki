@@ -6,6 +6,11 @@ Obs:<br>
 - Os colchetes não fazem parte do código.<br>
 - Os -- (Os traços iniciais não fazem parte do código)<br>
 
+**Geral**
+
+- Exibir a versão do PowerShell <br>
+   $PSVersionTable   
+
 **REDES**
 
 **Informações do adaptador de redes**<br>
