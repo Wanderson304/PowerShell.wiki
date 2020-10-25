@@ -6,3 +6,4 @@
 [Don Jones](https://donjones.com/powershell/) <br>
 [Powershell Tools](http://powershell-tools.com/) <br>
 [Guido Oliveira](https://guidooliveira.com/home/) <br>
+[Microsoft PowerShell Community](https://techcommunity.microsoft.com/t5/powershell/ct-p/WindowsPowerShell) <br>
