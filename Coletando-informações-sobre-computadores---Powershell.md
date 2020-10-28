@@ -1,0 +1,1 @@
+**Coletando informações sobre computadores**
