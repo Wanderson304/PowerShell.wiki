@@ -38,7 +38,7 @@ Obs:<br>
 **Exibir os processos de um aplicativo** <br>
 -- Get-Process
 
-
+[Gerenciando Processos](https://docs.microsoft.com/pt-br/powershell/scripting/samples/managing-processes-with-process-cmdlets?view=powershell-7.1) <br>
 
 
 
