@@ -9,3 +9,4 @@
 [Alterar nome do computador via PowerShell](https://www.profissionaisti.com.br/windows-powershell-alterando-nome-do-servidor/) <br>
 
 [Como Listar Todos os Programas Instalados no Windows Com Power Shell](https://www.youtube.com/watch?v=t8ak98qBlD4) <br>
+[LIMPEZA AUTOMÁTICA DO COMPUTADOR 2020 - Windows PowerShell](https://www.youtube.com/watch?v=hEg6RrYX-ww) <br>
