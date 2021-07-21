@@ -11,3 +11,4 @@
 [Como Listar Todos os Programas Instalados no Windows Com Power Shell](https://www.youtube.com/watch?v=t8ak98qBlD4) <br>
 [LIMPEZA AUTOMÁTICA DO COMPUTADOR 2020 - Windows PowerShell](https://www.youtube.com/watch?v=hEg6RrYX-ww) <br>
 [Como criar diversos diretórios no Windows Power Shell?](https://www.youtube.com/watch?v=d6WBfy0GZUg) <br>
+[PowerShell: Trabalhando com Serviços](http://www.linhadecodigo.com.br/artigo/2346/powershell-trabalhando-com-servicos.aspx) <br>
