@@ -5,6 +5,7 @@
 [CMDLET: Como gerenciar interface de rede via PowerShell no Windows](https://www.profissionaisti.com.br/cmdlet-como-gerenciar-interface-de-rede-via-powershell-no-windows/) <br>
 [Executando tarefas de redes com PowerShell](https://docs.microsoft.com/pt-br/powershell/scripting/samples/performing-networking-tasks?view=powershell-7) <br>
 [Powershell - Testar conectividade de porta TCP](https://techexpert.tips/pt-br/powershell-pt-br/powershell-testar-conectividade-de-porta-tcp/) <br>
+[Abrir uma porta no Firewall usando a linha de comando](https://techexpert.tips/pt-br/windows-pt-br/windows-abrir-uma-porta-no-firewall-usando-a-linha-de-comando/) <br>
 
 **1. Visualizar as configurações de rede atuais dos adaptadores <br>**
 Get-NetIPConfiguration
