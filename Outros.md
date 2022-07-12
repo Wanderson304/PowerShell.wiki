@@ -8,6 +8,7 @@
 [Descubra o poder do Windows Powershell](https://docplayer.com.br/10877486-Descubra-o-poder-do-windows-powershell.html) <br>
 [Alterar nome do computador via PowerShell](https://www.profissionaisti.com.br/windows-powershell-alterando-nome-do-servidor/) <br>
 
+[**Como executar scripts do PowerShell automaticamente no Windows 10**](https://pt.naneedigital.com/article/how_to_autorun_powershell_scripts_on_windows_10) - [[MUito importante]] <br> 
 [Como Listar Todos os Programas Instalados no Windows Com Power Shell](https://www.youtube.com/watch?v=t8ak98qBlD4) <br>
 [LIMPEZA AUTOMÁTICA DO COMPUTADOR 2020 - Windows PowerShell](https://www.youtube.com/watch?v=hEg6RrYX-ww) <br>
 [Como criar diversos diretórios no Windows Power Shell?](https://www.youtube.com/watch?v=d6WBfy0GZUg) <br>
