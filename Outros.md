@@ -9,6 +9,7 @@
 [Alterar nome do computador via PowerShell](https://www.profissionaisti.com.br/windows-powershell-alterando-nome-do-servidor/) <br>
 
 [**Como executar scripts do PowerShell automaticamente no Windows 10**](https://pt.naneedigital.com/article/how_to_autorun_powershell_scripts_on_windows_10) - [[MUito importante]] <br> 
+[Agendar script do PowerShell com agendador de tarefas](https://soundartifacts.com/pt/how-to/86-how-to-run-a-powershell-script-on-schedule-using-task-scheduler.html)  - [[MUito importante]] <br>
 [**Powershell - Criar pontos de restauração**](https://techexpert.tips/pt-br/powershell-pt-br/powershell-criar-pontos-de-restauracao/) - [[ TOP ]] <br>
 
 [Como Listar Todos os Programas Instalados no Windows Com Power Shell](https://www.youtube.com/watch?v=t8ak98qBlD4) <br>
