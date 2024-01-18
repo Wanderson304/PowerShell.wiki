@@ -18,3 +18,4 @@
 [PowerShell: Trabalhando com Serviços](http://www.linhadecodigo.com.br/artigo/2346/powershell-trabalhando-com-servicos.aspx) <br>
 
 [Coleção de comandos Powershell](https://techexpert.tips/pt-br/powershell-pt-br/powershell-criar-uma-conta-de-usuario-local/) <br> 
+[How to Rename a File in PowerShell?](https://www.sharepointdiary.com/2020/05/powershell-to-rename-file.html) <br> [[TOP]]
