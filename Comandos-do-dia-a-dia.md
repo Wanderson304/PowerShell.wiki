@@ -6,7 +6,7 @@ Obs:<br>
 - Os colchetes não fazem parte do código.<br>
 - Os -- (Os traços iniciais não fazem parte do código)<br>
 
-**Geral**
+**GERAL**
 
 - Exibir a versão do PowerShell <br>
    $PSVersionTable   
