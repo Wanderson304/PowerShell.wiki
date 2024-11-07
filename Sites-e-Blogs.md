@@ -7,4 +7,4 @@
 [Powershell Tools](http://powershell-tools.com/) <br>
 [Guido Oliveira](https://guidooliveira.com/home/) <br>
 [Microsoft PowerShell Community](https://techcommunity.microsoft.com/t5/powershell/ct-p/WindowsPowerShell) <br>
-[Vários tutoriais](https://www.pdq.com/blog/categories/powershell/1/) <br>
+[PQD](https://www.pdq.com/blog/categories/powershell/1/) - [[Vários tutoriais tops]]<br>
