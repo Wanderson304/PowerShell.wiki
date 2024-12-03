@@ -19,4 +19,5 @@
 
 [Coleção de comandos Powershell](https://techexpert.tips/pt-br/powershell-pt-br/powershell-criar-uma-conta-de-usuario-local/) <br> 
 [How to Rename a File in PowerShell?](https://www.sharepointdiary.com/2020/05/powershell-to-rename-file.html) [[TOP]] <br> 
-[Módulo BurntToast PowerShell](https://www.pdq.com/blog/display-toast-notifications-with-powershell-burnt-toast-module/) - Notificações no Windows<br>
+[Módulo BurntToast PowerShell](https://www.pdq.com/blog/display-toast-notifications-with-powershell-burnt-toast-module/) - Pop-Up<br>
+[https://woshub.com/popup-notification-powershell/](https://woshub.com/popup-notification-powershell/) - Pop-Up<br>
