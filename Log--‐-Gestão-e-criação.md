@@ -1,0 +1,10 @@
+**Log Gestão e criação**
+
+[Dcc Log em PowerShell](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/about/about_logging_windows?view=powershell-7.4) <br>
+
+[How to Create a Log File in PowerShell?](https://powershellfaqs.com/powershell-write-to-log-file/) <br>
+[Como criar um arquivo de log no script do PowerShell?](https://www.sharepointdiary.com/2019/06/create-log-file-in-powershell-script.html) <br>
+
+
+
+
