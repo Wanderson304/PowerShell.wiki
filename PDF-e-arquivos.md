@@ -1,0 +1,10 @@
+[Doc Leitura de arquivos](Gerenciando o local atual) <br>
+
+[Get-Content](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.management/get-content?view=powershell-7.4) <br>
+[PowerShell: Lendo um arquivo texto](https://bertuc.ci/powershell-lendo-um-arquivo-texto/) <br>
+[PowerShell Intermediate Tutorial 5 : CSV Files [Intermediate]](https://www.youtube.com/watch?v=xw6olVd7uBQ&list=PLnK11SQMNnE6PcfDVgqPZ44aA4Cjc-ETg&index=5) <br>
+
+[Tratando saída de arquivo](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/out-file?view=powershell-7.4) <br>
+[How to send output to a file](https://devblogs.microsoft.com/powershell-community/how-to-send-output-to-a-file/) <br>
+
+
