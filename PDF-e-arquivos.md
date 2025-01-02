@@ -8,5 +8,6 @@ Associado a [Sainda-e-entrada-e-interão](https://github.com/Wanderson304/PowerS
 
 [Tratando saída de arquivo](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/out-file?view=powershell-7.4) <br>
 [How to send output to a file](https://devblogs.microsoft.com/powershell-community/how-to-send-output-to-a-file/) <br>
+[Usando GCI para valdar parte d eum texto dentro d eum arquivo](https://www.youtube.com/watch?v=FUslaKnLXDs&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=23) <br>
 
 
