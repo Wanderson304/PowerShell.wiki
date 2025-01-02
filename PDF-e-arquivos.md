@@ -1,4 +1,4 @@
-[Doc Leitura de arquivos](Gerenciando o local atual) <br>
+**PDF e arquivos**
 
 Associado a [Sainda-e-entrada-e-interão](https://github.com/Wanderson304/PowerShell/wiki/Sainda-e-entrada-e-intera%C3%A7%C3%A3o) <br>
 
