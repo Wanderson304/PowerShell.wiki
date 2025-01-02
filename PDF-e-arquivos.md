@@ -1,5 +1,8 @@
 **PDF e arquivos**
 
+[Doc Trabalhando com arquivos e pastas](https://learn.microsoft.com/pt-br/powershell/scripting/samples/working-with-files-and-folders?view=powershell-7.4) <br>
+[Doc Get-ChildItem](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem?view=powershell-7.4) <br>
+
 Associado a [Sainda-e-entrada-e-interão](https://github.com/Wanderson304/PowerShell/wiki/Sainda-e-entrada-e-intera%C3%A7%C3%A3o) <br>
 
 [Get-Content](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.management/get-content?view=powershell-7.4) <br>
