@@ -1,3 +1,6 @@
 **Estruturas de decisão**
 
+[Documentacao](https://learn.microsoft.com/pt-br/powershell/scripting/learn/deep-dives/everything-about-if?view=powershell-7.4) <br>
+[Documentacao](https://learn.microsoft.com/en-us/powershell/scripting/samples/viewing-object-structure--get-member-?view=powershell-7.4) <br>
+
 [Estruturas de decisão | IF - ELSE](https://www.youtube.com/watch?v=FUslaKnLXDs&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=23) <br>
