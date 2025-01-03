@@ -6,7 +6,10 @@
 
 [Understanding a Windows PowerShell Module](https://github.com/MicrosoftDocs/PowerShell-Docs/blob/main/reference/docs-conceptual/developer/module/understanding-a-windows-powershell-module.md) <br>
 [Alguém pode me explicar os módulos?](https://www.reddit.com/r/PowerShell/comments/p7f462/can_somebody_explain_modules_to_me/?tl=pt-br) <br>
+
+[Powershell: Building a Module, one microstep at a time](https://powershellexplained.com/2017-05-27-Powershell-module-building-basics/) <br>
 [Creating a PowerShell Module](https://benheater.com/creating-a-powershell-module/) <br>
+[How to Make Custom PowerShell Modules](https://www.youtube.com/watch?v=4iu_L1FM4b0) <br>
 
 **Outros**
 
