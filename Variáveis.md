@@ -17,3 +17,7 @@
 [PowerShell Variable Scope Guide: Using Scope in Scripts and Modules](https://www.varonis.com/blog/powershell-variable-scope) <br>
 [PowerShell Global Variables: A Comprehensive Guide](https://www.sharepointdiary.com/2021/04/powershell-global-variables.html) <br>
 
+**Outros**
+
+[Exibir varias e Scopo de variáveis](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-variable?view=powershell-7.4) - [[TOP]]
+
