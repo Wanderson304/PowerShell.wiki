@@ -6,3 +6,4 @@
 [Estruturas de decisão | IF - ELSE](https://www.youtube.com/watch?v=FUslaKnLXDs&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=23) <br>
 [Estruturas de decisão | IF - ELSEIF - ELSE](https://www.youtube.com/watch?v=Vlsvv0hHYD8&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=24) <br>
 [Estruturas de decisão | SWITCH [1]](https://www.youtube.com/watch?v=vfbSPCpINoU&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=25) <br>
+[Resolvendo exercícios [1]](https://www.youtube.com/watch?v=eyjlqE948Hg&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=27) <br>
