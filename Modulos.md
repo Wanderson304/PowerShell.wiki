@@ -2,6 +2,8 @@
 
 [Doc Modules](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/about/about_modules?view=powershell-7.4) <br>
 [Doc Modulos](https://github.com/MicrosoftDocs/PowerShell-Docs/blob/main/reference/docs-conceptual/developer/module/how-to-create-a-windows-powershell-snap-in.md) <br>
+[Doc Import-Module](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/import-module?view=powershell-7.4) <br>
+
 [Doc lista de Módulos do Excel](https://learn.microsoft.com/en-us/powershell/module/cimcmdlets/?view=powershell-7.4) - [[Muto importante]]<br>
 [Doc Módulos do utilitário do PowerShell](https://learn.microsoft.com/pt-br/powershell/utility-modules/overview?view=ps-modules) <br>
 
