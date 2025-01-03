@@ -1,9 +1,14 @@
 **Modulos**
 
-[Doc Writing Help for PowerShell Modules](https://learn.microsoft.com/pt-br/powershell/scripting/developer/help/writing-help-for-windows-powershell-modules?view=powershell-7.4) <br>
-[Doc Writing a Windows PowerShell Module](https://github.com/MicrosoftDocs/PowerShell-Docs/blob/main/reference/docs-conceptual/developer/module/writing-a-windows-powershell-module.md) <br>
-[Módulos do utilitário do PowerShell](https://learn.microsoft.com/pt-br/powershell/utility-modules/overview?view=ps-modules) <br>
+[Doc Modules](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/about/about_modules?view=powershell-7.4) <br>
+[Doc Modulos](https://github.com/MicrosoftDocs/PowerShell-Docs/blob/main/reference/docs-conceptual/developer/module/how-to-create-a-windows-powershell-snap-in.md) <br>
+[Doc Módulos do utilitário do PowerShell](https://learn.microsoft.com/pt-br/powershell/utility-modules/overview?view=ps-modules) <br>
 
 [Understanding a Windows PowerShell Module](https://github.com/MicrosoftDocs/PowerShell-Docs/blob/main/reference/docs-conceptual/developer/module/understanding-a-windows-powershell-module.md) <br>
+
+**Outros**
+
+[Alguém pode me explicar os módulos?](https://www.reddit.com/r/PowerShell/comments/p7f462/can_somebody_explain_modules_to_me/?tl=pt-br) <br>
+[]() <br>
 
 
