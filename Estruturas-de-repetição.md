@@ -1,5 +1,6 @@
 **Estruturas de repetição**
 
+[Doc Controle de fluxo](https://learn.microsoft.com/pt-br/powershell/scripting/learn/ps101/06-flow-control?view=powershell-7.4) <br>
 [Documentacao](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/about/about_for?view=powershell-7.4) <br>
 
 [Estruturas de repetição | While](https://www.youtube.com/watch?v=-MjdUcOn6Yc&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=29) <br>
@@ -14,5 +15,13 @@
 [Curso PowerShell - 31: Break](https://www.youtube.com/watch?v=IRP81A1OC6I&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=32) <br>
 [Curso PowerShell - 32: Rótulos](https://www.youtube.com/watch?v=l4P-HpOI39s&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=33) <br>
 [Foreach](https://www.youtube.com/watch?v=AG3ve9cEno4&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=38) <br>
+
+**Outros**
+
+[Powershell Basico: Laços de Repetição](https://guidooliveira.com/powershell-basico-lacos-de-repeticao/) <br>
+[Como executar um loop do PowerShell: guia para aumentar sua eficiência de script](https://www.ninjaone.com/blog/how-to-execute-a-powershell-loop/) <br>
+[Powershell #17 – Introdução – Do-Until & Do-While](https://raphaelgomes.net/powershell-17-introducao-do-until-do-while/) <br>
+[]() <br>
+
 
 
