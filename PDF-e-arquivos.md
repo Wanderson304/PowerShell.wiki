@@ -13,4 +13,11 @@ Associado a [Sainda-e-entrada-e-interão](https://github.com/Wanderson304/PowerS
 [How to send output to a file](https://devblogs.microsoft.com/powershell-community/how-to-send-output-to-a-file/) <br>
 [Usando GCI para valdar parte d eum texto dentro d eum arquivo](https://www.youtube.com/watch?v=FUslaKnLXDs&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=23) <br>
 
+[Get-ChildItem PowerShell Ultimate Guide](https://blog.netwrix.com/2023/06/21/get-childitem-cmdlet-in-powershell/) <br>
+[Get-ChildItem - PDQ](https://www.pdq.com/powershell/get-childitem/) <br>
+[How to use PowerShell Get ChildItem Cmdlet](https://lazyadmin.nl/powershell/get-childitem/) <br>
+[How to use the Get-ChildItem cmdlet in PowerShell?]https://www.sharepointdiary.com/2021/11/get-childitem-powershell.html#ixzz8wONOLcBR <br>
+
+
+
 
