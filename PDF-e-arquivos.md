@@ -20,6 +20,8 @@ Associado a [Sainda-e-entrada-e-interão](https://github.com/Wanderson304/PowerS
 [How to use PowerShell Get ChildItem Cmdlet](https://lazyadmin.nl/powershell/get-childitem/) <br>
 [How to use the Get-ChildItem cmdlet in PowerShell?](https://www.sharepointdiary.com/2021/11/get-childitem-powershell.html#ixzz8wONOLcBR)<br>
 
+**Test-Path**
+
 [How to use Test-Path cmdlet in PowerShell](https://lazyadmin.nl/powershell/test-path/) <br>
 [Powershell Test-Path and If statement, executes both if and else statements](https://stackoverflow.com/questions/67884915/powershell-test-path-and-if-statement-executes-both-if-and-else-statements)<br>
 [Test-Path](https://www.pdq.com/powershell/test-path/) <br>
