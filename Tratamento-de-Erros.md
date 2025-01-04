@@ -3,7 +3,7 @@
 [Doc Try Cat](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/about/about_try_catch_finally?view=powershell-7.4) <br>
 [Doc Windows PowerShell Error Reporting](https://learn.microsoft.com/pt-br/powershell/scripting/developer/cmdlet/windows-powershell-error-reporting?view=powershell-7.4) <br>
 
-Associado a [Log]https://github.com/Wanderson304/PowerShell/wiki/Log--%E2%80%90-Gest%C3%A3o-e-cria%C3%A7%C3%A3o)
+Associado a [Log](https://github.com/Wanderson304/PowerShell/wiki/Log--%E2%80%90-Gest%C3%A3o-e-cria%C3%A7%C3%A3o)
 
 [Tratativa de erro com Powershell](https://www.youtube.com/watch?v=O3tFNBJSnqc) <br>
 [Try catch in PowerShell still showing error](https://stackoverflow.com/questions/74164393/try-catch-in-powershell-still-showing-error)<br>
