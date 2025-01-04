@@ -2,6 +2,8 @@
 
 [Doc Trabalhando com arquivos e pastas](https://learn.microsoft.com/pt-br/powershell/scripting/samples/working-with-files-and-folders?view=powershell-7.4) <br>
 [Doc Get-ChildItem](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem?view=powershell-7.4) <br>
+[Doc Test-Path](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-path?view=powershell-7.4) <br>
+
 
 Associado a [Sainda-e-entrada-e-interão](https://github.com/Wanderson304/PowerShell/wiki/Sainda-e-entrada-e-intera%C3%A7%C3%A3o) <br>
 
@@ -18,6 +20,11 @@ Associado a [Sainda-e-entrada-e-interão](https://github.com/Wanderson304/PowerS
 [How to use PowerShell Get ChildItem Cmdlet](https://lazyadmin.nl/powershell/get-childitem/) <br>
 [How to use the Get-ChildItem cmdlet in PowerShell?](https://www.sharepointdiary.com/2021/11/get-childitem-powershell.html#ixzz8wONOLcBR)<br>
 
+[How to use Test-Path cmdlet in PowerShell](https://lazyadmin.nl/powershell/test-path/) <br>
+[Powershell Test-Path and If statement, executes both if and else statements](https://stackoverflow.com/questions/67884915/powershell-test-path-and-if-statement-executes-both-if-and-else-statements)<br>
+[Test-Path](https://www.pdq.com/powershell/test-path/) <br>
+[Test-Path on multiple computers of an AD](https://superuser.com/questions/1783829/test-path-on-multiple-computers-of-an-ad) <br>
+[Test-path always returns false. (searched first, really)](https://forums.powershell.org/t/test-path-always-returns-false-searched-first-really/24345) <br>
 
 
 
