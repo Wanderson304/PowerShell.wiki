@@ -3,6 +3,7 @@
 [Doc Trabalhando com arquivos e pastas](https://learn.microsoft.com/pt-br/powershell/scripting/samples/working-with-files-and-folders?view=powershell-7.4) <br>
 [Doc Get-ChildItem](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem?view=powershell-7.4) <br>
 [Doc Test-Path](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-path?view=powershell-7.4) <br>
+[Doc Working with files and folders](https://learn.microsoft.com/en-us/powershell/scripting/samples/working-with-files-and-folders?view=powershell-7.4) <br>
 
 
 Associado a [Sainda-e-entrada-e-interão](https://github.com/Wanderson304/PowerShell/wiki/Sainda-e-entrada-e-intera%C3%A7%C3%A3o) <br>
@@ -28,6 +29,17 @@ Associado a [Sainda-e-entrada-e-interão](https://github.com/Wanderson304/PowerS
 [Test-Path](https://www.pdq.com/powershell/test-path/) <br>
 [Test-Path on multiple computers of an AD](https://superuser.com/questions/1783829/test-path-on-multiple-computers-of-an-ad) <br>
 [Test-path always returns false. (searched first, really)](https://forums.powershell.org/t/test-path-always-returns-false-searched-first-really/24345) <br>
+
+**Trabalhando com arquivos e pastas**
+
+[Schedule Your Tasks With PowerShell Scripts on Windows Server](https://openclassrooms.com/en/courses/7805656-schedule-your-tasks-with-powershell-scripts-on-windows-server) <br>
+[PowerShell Change owner of files and folders](https://stackoverflow.com/questions/22988384/powershell-change-owner-of-files-and-folders) <br>
+[File Management with PowerShell](https://superuser.com/questions/1298791/file-management-with-powershell) <br>
+[Get All Files from a Folder using PowerShell](https://www.sharepointdiary.com/2020/11/get-all-files-from-a-folder-using-powershell.html#ixzz8wOUI7MOI )<br>
+
+
+
+
 
 
 
