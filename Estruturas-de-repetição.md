@@ -14,7 +14,7 @@
 [Curso PowerShell - 30: Continue](https://www.youtube.com/watch?v=iIeTZdyph6s&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=31) <br>
 [Curso PowerShell - 31: Break](https://www.youtube.com/watch?v=IRP81A1OC6I&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=32) <br>
 [Curso PowerShell - 32: Rótulos](https://www.youtube.com/watch?v=l4P-HpOI39s&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=33) <br>
-[Foreach](https://www.youtube.com/watch?v=AG3ve9cEno4&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=38) <br>
+[Foreach](https://www.youtube.com/watch?v=AG3ve9cEno4&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=38) - aplica  uma ação/tarefa para cada item de uma lista ou objeto<br>
 
 **Outros**
 
