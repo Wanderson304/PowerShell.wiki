@@ -6,7 +6,7 @@
 [Estruturas de repetição | While](https://www.youtube.com/watch?v=-MjdUcOn6Yc&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=29) - Repete uma ação/tarefa até determinada condição seja satisfeita <br>
 [Estruturas de repetição | Do-While](https://www.youtube.com/watch?v=hTyOxVcntlQ&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=30) - Repete uma ação/terefa enquanto  uma condição não for atingida <br>
 
-[Estruturas de repetição | For [1]](https://www.youtube.com/watch?v=PbgEe9dVLIs&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=34) <br>
+[Estruturas de repetição | For [1]](https://www.youtube.com/watch?v=PbgEe9dVLIs&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=34) - Repete uma ação/tarefa em uma quantidade de vezes já definidas<br>
 [Estruturas de repetição | For [2]](https://www.youtube.com/watch?v=LqfIbSDlL6k&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=36) <br>
 [Estruturas de repetição | For Infinito](https://www.youtube.com/watch?v=8x-e0Ujy824&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=35) <br>
 [Foreach](https://www.youtube.com/watch?v=AG3ve9cEno4&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=38) - Aplica  uma ação/tarefa para cada item de uma lista ou objeto<br>
