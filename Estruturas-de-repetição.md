@@ -4,7 +4,7 @@
 [Documentacao](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/about/about_for?view=powershell-7.4) <br>
 
 [Estruturas de repetição | While](https://www.youtube.com/watch?v=-MjdUcOn6Yc&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=29) <br>
-[Estruturas de repetição | Do-While](https://www.youtube.com/watch?v=hTyOxVcntlQ&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=30) <br>
+[Estruturas de repetição | Do-While](https://www.youtube.com/watch?v=hTyOxVcntlQ&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=30) - Repete até que o usuário escolha sair ou atinja o critério definido<br>
 
 [Estruturas de repetição | For [1]](https://www.youtube.com/watch?v=PbgEe9dVLIs&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=34) <br>
 [Estruturas de repetição | For Infinito](https://www.youtube.com/watch?v=8x-e0Ujy824&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=35) <br>
