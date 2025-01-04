@@ -9,6 +9,7 @@
 [Estruturas de repetição | For [1]](https://www.youtube.com/watch?v=PbgEe9dVLIs&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=34) - Repete uma ação/tarefa em uma quantidade de vezes já definidas<br>
 [Estruturas de repetição | For [2]](https://www.youtube.com/watch?v=LqfIbSDlL6k&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=36) <br>
 [Estruturas de repetição | For Infinito](https://www.youtube.com/watch?v=8x-e0Ujy824&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=35) <br>
+[Estruturas de repetição | For aninhado](https://www.youtube.com/watch?v=R-3T9f2kNm4&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=37) <br>
 [Foreach](https://www.youtube.com/watch?v=AG3ve9cEno4&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=38) - Aplica  uma ação/tarefa para cada item de uma lista ou objeto<br>
 
 [Curso PowerShell - 30: Continue](https://www.youtube.com/watch?v=iIeTZdyph6s&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=31) <br>
