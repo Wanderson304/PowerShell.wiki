@@ -2,6 +2,8 @@
 
 [Doc Try Cat](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/about/about_try_catch_finally?view=powershell-7.4) <br>
 [Doc Windows PowerShell Error Reporting](https://learn.microsoft.com/pt-br/powershell/scripting/developer/cmdlet/windows-powershell-error-reporting?view=powershell-7.4) <br>
+[Doc Get-Error](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.utility/get-error?view=powershell-7.4) <br>
+[Doc Write-Error](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.utility/write-error?view=powershell-7.4) <br>
 
 Associado a [Logs](https://github.com/Wanderson304/PowerShell/wiki/Log--%E2%80%90-Gest%C3%A3o-e-cria%C3%A7%C3%A3o)
 
