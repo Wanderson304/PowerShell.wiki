@@ -6,10 +6,12 @@
 [PowerShell ArrayList – A Beginners Guide!](https://www.sharepointdiary.com/2021/11/powershell-arraylist-beginners-guide.html) <br>
 [PowerShell Array Guide: How to Use and Create](https://www.varonis.com/blog/powershell-array) <br>
 
-
 **Matriz**
 
 [Doc matrizes](https://learn.microsoft.com/pt-br/powershell/scripting/learn/deep-dives/everything-about-arrays?view=powershell-7.4) <br>
+
+[Coleções | Matrizes](https://www.youtube.com/watch?v=5KwnkoZ1T24&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=39) <br>
+[Coleções | Matrizes genéricas](https://www.youtube.com/watch?v=ibpmieVxHVA&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=41) <br>
 
 [Como verificar se uma variável é uma matriz no PowerShell?](https://powershellfaqs.com/check-if-a-variable-is-an-array-in-powershell/) <br>
 [Funções e matrizes de objetos](https://www.reddit.com/r/PowerShell/comments/lb2x3s/functions_and_arrays_of_objects/?tl=pt-br) <br>
