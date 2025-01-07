@@ -8,6 +8,10 @@
 
 Associado a [Saínda, entrada e interação](https://github.com/Wanderson304/PowerShell/wiki/Sainda-e-entrada-e-intera%C3%A7%C3%A3o) <br>
 
+[PowerShell Intermediate Tutorial 5 : CSV Files](https://www.youtube.com/watch?v=xw6olVd7uBQ&list=PLnK11SQMNnE6PcfDVgqPZ44aA4Cjc-ETg&index=6) <br>
+[PowerShell Intermediate Tutorial 6 : JSON & APIs [Intermediate]](https://www.youtube.com/watch?v=Y0HP-DatueU&list=PLnK11SQMNnE6PcfDVgqPZ44aA4Cjc-ETg&index=7) <br>
+[PowerShell Intermediate Tutorial 7 : XML [Intermediate]](https://www.youtube.com/watch?v=3Bjk6wTB5fM&list=PLnK11SQMNnE6PcfDVgqPZ44aA4Cjc-ETg&index=8) <br>
+
 [Get-Content](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.management/get-content?view=powershell-7.4) <br>
 [PowerShell: Lendo um arquivo texto](https://bertuc.ci/powershell-lendo-um-arquivo-texto/) <br>
 [PowerShell Intermediate Tutorial 5 : CSV Files [Intermediate]](https://www.youtube.com/watch?v=xw6olVd7uBQ&list=PLnK11SQMNnE6PcfDVgqPZ44aA4Cjc-ETg&index=5) <br>
