@@ -12,6 +12,7 @@ Associado a [Saínda, entrada e interação](https://github.com/Wanderson304/Pow
 [PowerShell: Lendo um arquivo texto](https://bertuc.ci/powershell-lendo-um-arquivo-texto/) <br>
 [PowerShell Intermediate Tutorial 5 : CSV Files [Intermediate]](https://www.youtube.com/watch?v=xw6olVd7uBQ&list=PLnK11SQMNnE6PcfDVgqPZ44aA4Cjc-ETg&index=5) <br>
 [Usando Foreach para listar arquivos](https://www.youtube.com/watch?v=AG3ve9cEno4&list=PLO_mlVzHgDw3EIKrT5rma_rmC4Lcc7ihT&index=38) - [[TOP]] <br>
+[How to Concatenate String in PowerShell?](https://www.sharepointdiary.com/2021/10/concatenate-string-powershell.html) <br>
 
 [Tratando saída de arquivo](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/out-file?view=powershell-7.4) <br>
 [How to send output to a file](https://devblogs.microsoft.com/powershell-community/how-to-send-output-to-a-file/) <br>
