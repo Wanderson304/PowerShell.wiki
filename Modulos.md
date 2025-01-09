@@ -14,6 +14,13 @@
 [Creating a PowerShell Module](https://benheater.com/creating-a-powershell-module/) <br>
 [How to Make Custom PowerShell Modules](https://www.youtube.com/watch?v=4iu_L1FM4b0) <br>
 
+**Dominar os módulos abaixo**
+
+[Modulo: Microsoft.PowerShell.Core](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/?view=powershell-7.4) <br>
+[Modulo: Microsoft.PowerShell.Management](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.management/?view=powershell-7.4) <br>
+[Modulo: Microsoft.PowerShell.Utility](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.utility/?view=powershell-7.4) <br>
+[Modulo: Microsoft.PowerShell.Core](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/?view=powershell-7.4) <br>
+
 **Outros**
 
 [????]() <br>
