@@ -5,7 +5,6 @@
 [Doc Test-Path](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-path?view=powershell-7.4) <br>
 [Doc Working with files and folders](https://learn.microsoft.com/en-us/powershell/scripting/samples/working-with-files-and-folders?view=powershell-7.4) <br>
 
-
 Associado a [Saínda, entrada e interação](https://github.com/Wanderson304/PowerShell/wiki/Sainda-e-entrada-e-intera%C3%A7%C3%A3o) <br>
 
 [PowerShell Intermediate Tutorial 5 : CSV Files](https://www.youtube.com/watch?v=xw6olVd7uBQ&list=PLnK11SQMNnE6PcfDVgqPZ44aA4Cjc-ETg&index=6) <br>
@@ -29,6 +28,8 @@ Associado a [Saínda, entrada e interação](https://github.com/Wanderson304/Pow
 
 **Test-Path**
 
+[Doc Test-Path](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-path?view=powershell-7.4) <br>
+
 [How to use Test-Path cmdlet in PowerShell](https://lazyadmin.nl/powershell/test-path/) <br>
 [Powershell Test-Path and If statement, executes both if and else statements](https://stackoverflow.com/questions/67884915/powershell-test-path-and-if-statement-executes-both-if-and-else-statements)<br>
 [Test-Path](https://www.pdq.com/powershell/test-path/) <br>
@@ -41,6 +42,17 @@ Associado a [Saínda, entrada e interação](https://github.com/Wanderson304/Pow
 [PowerShell Change owner of files and folders](https://stackoverflow.com/questions/22988384/powershell-change-owner-of-files-and-folders) <br>
 [File Management with PowerShell](https://superuser.com/questions/1298791/file-management-with-powershell) <br>
 [Get All Files from a Folder using PowerShell](https://www.sharepointdiary.com/2020/11/get-all-files-from-a-folder-using-powershell.html#ixzz8wOUI7MOI )<br>
+
+**New-Item**
+
+[Doc new-item](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item?view=powershell-7.4) <br>
+
+[New-Item](https://www.pdq.com/powershell/new-item/) <br>
+[How to Use PowerShell new-item to Create Files and Directories?](https://powershellfaqs.com/powershell-new-item/) <br>
+[A Beginners Guide To PowerShell New-Item](https://adamtheautomator.com/powershell-new-item/) <br>
+
+
+
 
 
 
