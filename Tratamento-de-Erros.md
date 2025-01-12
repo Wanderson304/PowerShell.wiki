@@ -4,6 +4,7 @@
 [Doc Windows PowerShell Error Reporting](https://learn.microsoft.com/pt-br/powershell/scripting/developer/cmdlet/windows-powershell-error-reporting?view=powershell-7.4) <br>
 [Doc Get-Error](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.utility/get-error?view=powershell-7.4) <br>
 [Doc Write-Error](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.utility/write-error?view=powershell-7.4) <br>
+[Doc Tudo o que você queria saber sobre exceções](https://learn.microsoft.com/pt-br/powershell/scripting/learn/deep-dives/everything-about-exceptions?view=powershell-7.4) <br>
 
 Associado a [Logs](https://github.com/Wanderson304/PowerShell/wiki/Log--%E2%80%90-Gest%C3%A3o-e-cria%C3%A7%C3%A3o)
 
