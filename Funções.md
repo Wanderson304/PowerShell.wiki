@@ -8,6 +8,10 @@
 [How to Create and Use Functions in PowerShell?](https://powershellfaqs.com/functions-in-powershell/) <br>
 [PowerShell Functions: A Comprehensive Beginner’s Guide](https://www.sharepointdiary.com/2021/11/powershell-function.html) <br>
 
+**Parâmetros**
+
+[Compreendendo os parâmetros de função do Windows PowerShell](https://www.techtarget.com/searchwindowsserver/tip/Understanding-the-parameters-of-Windows-PowerShell-functions) <br>
+
 
 
 
