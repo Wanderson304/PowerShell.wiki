@@ -13,7 +13,4 @@
 [Doc Parameters](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters?view=powershell-7.4) <br>
 
 [Compreendendo os parâmetros de função do Windows PowerShell](https://www.techtarget.com/searchwindowsserver/tip/Understanding-the-parameters-of-Windows-PowerShell-functions) <br>
-
-
-
-
+[PowerShell Function Parameters: A Beginner’s Guide](https://www.sharepointdiary.com/2021/02/powershell-function-parameters.html) <br>
