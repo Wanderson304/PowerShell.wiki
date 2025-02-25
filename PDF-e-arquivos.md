@@ -7,6 +7,7 @@
 
 Associado a [Saínda, entrada e interação](https://github.com/Wanderson304/PowerShell/wiki/Sainda-e-entrada-e-intera%C3%A7%C3%A3o) <br>
 
+[PowerShell! Creating Files](https://www.youtube.com/watch?v=CSK7TSaYm-Q) <br>
 [PowerShell Intermediate Tutorial 5 : CSV Files](https://www.youtube.com/watch?v=xw6olVd7uBQ&list=PLnK11SQMNnE6PcfDVgqPZ44aA4Cjc-ETg&index=6) <br>
 [PowerShell Intermediate Tutorial 6 : JSON & APIs [Intermediate]](https://www.youtube.com/watch?v=Y0HP-DatueU&list=PLnK11SQMNnE6PcfDVgqPZ44aA4Cjc-ETg&index=7) <br>
 [PowerShell Intermediate Tutorial 7 : XML [Intermediate]](https://www.youtube.com/watch?v=3Bjk6wTB5fM&list=PLnK11SQMNnE6PcfDVgqPZ44aA4Cjc-ETg&index=8) <br>
