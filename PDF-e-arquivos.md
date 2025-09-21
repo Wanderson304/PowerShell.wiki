@@ -43,6 +43,10 @@ Associado a [Saínda, entrada e interação](https://github.com/Wanderson304/Pow
 [PowerShell Change owner of files and folders](https://stackoverflow.com/questions/22988384/powershell-change-owner-of-files-and-folders) <br>
 [File Management with PowerShell](https://superuser.com/questions/1298791/file-management-with-powershell) <br>
 [Get All Files from a Folder using PowerShell](https://www.sharepointdiary.com/2020/11/get-all-files-from-a-folder-using-powershell.html#ixzz8wOUI7MOI )<br>
+[Como ler um arquivo de texto no PowerShell usando Get-Content?](https://www.sharepointdiary.com/2022/02/read-text-file-in-powershell.html) - [[TOP]] 
+[Arquivos de texto grandes com PowerShell](https://johnywalves.com.br/grandes-arquivos-powershell/) <br>
+[Como substituir texto em um arquivo usando o PowerShell?](https://www.sharepointdiary.com/2022/08/powershell-replace-string-in-text-file.html) - [[Usado para criar configurações]] <br>
+[Localiza texto em cadeias de caracteres e arquivos](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.utility/select-string?view=powershell-7.5) <br>
 
 **New-Item**
 
