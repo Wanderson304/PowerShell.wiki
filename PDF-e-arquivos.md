@@ -1,11 +1,11 @@
 **PDF e arquivos**
 
+Associado a [Saínda, entrada e interação](https://github.com/Wanderson304/PowerShell/wiki/Sainda-e-entrada-e-intera%C3%A7%C3%A3o) <br>
+
 [Doc Trabalhando com arquivos e pastas](https://learn.microsoft.com/pt-br/powershell/scripting/samples/working-with-files-and-folders?view=powershell-7.4) <br>
 [Doc Get-ChildItem](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem?view=powershell-7.4) <br>
 [Doc Test-Path](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-path?view=powershell-7.4) <br>
 [Doc Working with files and folders](https://learn.microsoft.com/en-us/powershell/scripting/samples/working-with-files-and-folders?view=powershell-7.4) <br>
-
-Associado a [Saínda, entrada e interação](https://github.com/Wanderson304/PowerShell/wiki/Sainda-e-entrada-e-intera%C3%A7%C3%A3o) <br>
 
 [PowerShell! Creating Files](https://www.youtube.com/watch?v=CSK7TSaYm-Q) <br>
 [PowerShell Intermediate Tutorial 5 : CSV Files](https://www.youtube.com/watch?v=xw6olVd7uBQ&list=PLnK11SQMNnE6PcfDVgqPZ44aA4Cjc-ETg&index=6) <br>
