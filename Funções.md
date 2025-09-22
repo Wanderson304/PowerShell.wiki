@@ -3,8 +3,8 @@
 [Doc Funções](https://learn.microsoft.com/pt-br/powershell/scripting/learn/ps101/09-functions?view=powershell-7.4) <br>
 [Doc Funçõe Referencias](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/about/about_functions?view=powershell-7.4) <br>
 
-[How To Create Functions in Powershell Scripts](https://www.itprotoday.com/powershell/how-to-create-functions-in-powershell-scripts) <br>
-[Compreendendo funções no PowerShell](https://www.business.com/articles/functions-in-powershell/) <br>
+[How To Create Functions in Powershell Scripts](https://www.itprotoday.com/powershell/how-to-create-functions-in-powershell-scripts) - OK<br>
+[Compreendendo funções no PowerShell](https://www.business.com/articles/functions-in-powershell/) - ... <br>
 [How to Create and Use Functions in PowerShell?](https://powershellfaqs.com/functions-in-powershell/) <br>
 [PowerShell Functions: A Comprehensive Beginner’s Guide](https://www.sharepointdiary.com/2021/11/powershell-function.html) <br>
 
