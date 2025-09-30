@@ -5,7 +5,7 @@
 
 [How To Create Functions in Powershell Scripts](https://www.itprotoday.com/powershell/how-to-create-functions-in-powershell-scripts) - OK<br>
 [Compreendendo funções no PowerShell](https://www.business.com/articles/functions-in-powershell/) - OK - [[TOP]] <br>
-[How to Create and Use Functions in PowerShell?](https://powershellfaqs.com/functions-in-powershell/) - ... / Positional and Named Parameters <br>
+[How to Create and Use Functions in PowerShell?](https://powershellfaqs.com/functions-in-powershell/) - ... / Begin, Process, and End Blocks <br>
 [PowerShell Functions: A Comprehensive Beginner’s Guide](https://www.sharepointdiary.com/2021/11/powershell-function.html) <br>
 
 **Parâmetros**
