@@ -15,3 +15,7 @@
 [Compreendendo os parâmetros de função do Windows PowerShell](https://www.techtarget.com/searchwindowsserver/tip/Understanding-the-parameters-of-Windows-PowerShell-functions) - OK<br>
 [PowerShell Function Parameters: A Beginner’s Guide](https://www.sharepointdiary.com/2021/02/powershell-function-parameters.html) <br>
 [PowerShell Function Examples with Parameters](https://powershellfaqs.com/powershell-function-examples-with-parameters/) - [[TOP]] <br>
+
+"Begin, Process, and End Blocks in a Function"
+
+[Understanding PowerShell Begin, Process, and End blocks](https://4sysops.com/archives/understanding-powershell-begin-process-and-end-blocks/) <br>
