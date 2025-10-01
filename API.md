@@ -5,9 +5,7 @@
 
 Associado a [Dev-NodeJS](https://github.com/Wanderson304/Dev-NodeJS/wiki/0-Forma%C3%A7%C3%A3o) - Lista de APIs estar logo abaixo<br>
 
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[Invoke-RestMethod](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.utility/invoke-restmethod?view=powershell-7.5) 
+[Como Chamar uma API pelo PowerShell](https://sqlcrespi.com/2023/06/09/como-chamar-uma-api-pelo-powershell/) <br>
+[REST API PowerShell Script Examples](https://docs.delinea.com/online-help/secret-server-11-6-x/api-scripting/rest-api-powershell-examples/index.htm) <br>
+
