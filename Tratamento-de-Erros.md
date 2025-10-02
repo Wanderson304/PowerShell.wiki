@@ -12,3 +12,5 @@ Associado a [Logs](https://github.com/Wanderson304/PowerShell/wiki/Log--%E2%80%9
 [Try catch in PowerShell still showing error](https://stackoverflow.com/questions/74164393/try-catch-in-powershell-still-showing-error)<br>
 [How to Use PowerShell Try Catch to Handle Errors?](https://www.sharepointdiary.com/2021/07/powershell-try-catch-exception-handling.html#ixzz8wOGJ14Oa) <br>
 []() <br>
+
+[Exemplo de Try Catch](https://github.com/Wanderson304/PowerShell/blob/master/Exemplo%20de%20Try-catch.ps1) <br>
