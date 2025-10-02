@@ -18,4 +18,10 @@
 
 "Begin, Process, and End Blocks in a Function"
 
+[Doc Geral](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_methods?view=powershell-7.5) <br>
+
 [Understanding PowerShell Begin, Process, and End blocks](https://4sysops.com/archives/understanding-powershell-begin-process-and-end-blocks/) <br>
+[PowerShell Begin Process End Blocks Demystified](https://jeffbrown.tech/powershell-begin-process-end/)<br>
+[Advanced PowerShell Functions: Begin to Process to End](https://www.sapien.com/blog/2019/05/13/advanced-powershell-functions-begin-to-process-to-end/) <br>
+
+
