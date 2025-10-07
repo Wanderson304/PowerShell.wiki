@@ -22,9 +22,12 @@
 **Hashtable**
 
 [Doc Tudo o que você queria saber sobre hashtables](https://learn.microsoft.com/pt-br/powershell/scripting/learn/deep-dives/everything-about-hashtable?view=powershell-7.5) <br>
+[Doc about_Hash_Tables](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_hash_tables?view=powershell-7.5) <br>
 
+[A Beginner Guide to Using PowerShell Hashtable](https://adamtheautomator.com/powershell-hashtable/) <br>
+[Powershell: Everything you wanted to know about hashtables](https://powershellexplained.com/2016-11-06-powershell-hashtable-everything-you-wanted-to-know-about/) <br>
 [Retrieve User Information](https://powershellfaqs.com/functions-in-powershell/) <br>
-[]() <br>
+
 
 
 
