@@ -19,4 +19,12 @@
 [Funções e matrizes de objetos](https://www.reddit.com/r/PowerShell/comments/lb2x3s/functions_and_arrays_of_objects/?tl=pt-br) <br>
 [Powershell – Contando elementos de matriz](https://techexpert.tips/pt-br/powershell-pt-br/powershell-contando-elementos-de-matriz/) <br>
 
+**Hashtable**
+
+[Doc Tudo o que você queria saber sobre hashtables](https://learn.microsoft.com/pt-br/powershell/scripting/learn/deep-dives/everything-about-hashtable?view=powershell-7.5) <br>
+
+[Retrieve User Information](https://powershellfaqs.com/functions-in-powershell/) <br>
+[]() <br>
+
+
 
