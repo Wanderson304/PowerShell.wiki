@@ -15,6 +15,8 @@
 [Compreendendo os parâmetros de função do Windows PowerShell](https://www.techtarget.com/searchwindowsserver/tip/Understanding-the-parameters-of-Windows-PowerShell-functions) - OK<br>
 [PowerShell Function Parameters: A Beginner’s Guide](https://www.sharepointdiary.com/2021/02/powershell-function-parameters.html) <br>
 [PowerShell Function Examples with Parameters](https://powershellfaqs.com/powershell-function-examples-with-parameters/) - [[TOP]] <br>
+[Como validar um conjunto de argumentos](https://learn.microsoft.com/pt-br/powershell/scripting/developer/cmdlet/how-to-validate-an-argument-set?view=powershell-7.5) <br>
+[PowerShell ValidateSet: Autocompletar e Valores de Parâmetros](https://adamtheautomator.com/powershell-validateset/) <br>
 
 "Begin, Process, and End Blocks in a Function"
 
