@@ -6,13 +6,13 @@
 [How To Create Functions in Powershell Scripts](https://www.itprotoday.com/powershell/how-to-create-functions-in-powershell-scripts) - OK<br>
 [Compreendendo funções no PowerShell](https://www.business.com/articles/functions-in-powershell/) - OK - [[TOP]] <br>
 [How to Create and Use Functions in PowerShell?](https://powershellfaqs.com/functions-in-powershell/) - OK - [[TOP]] <br>
-[PowerShell Functions: A Comprehensive Beginner’s Guide](https://www.sharepointdiary.com/2021/11/powershell-function.html) - [[BASE]] <br>
+[PowerShell Functions: A Comprehensive Beginner’s Guide](https://www.sharepointdiary.com/2021/11/powershell-function.html) - OK - [[BASE]] <br>
 
 **Parâmetros**
 
 [Doc Parameters](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters?view=powershell-7.4) <br>
 
-[Compreendendo os parâmetros de função do Windows PowerShell](https://www.techtarget.com/searchwindowsserver/tip/Understanding-the-parameters-of-Windows-PowerShell-functions) - OK<br>
+[Compreendendo os parâmetros de função do Windows PowerShell](https://www.techtarget.com/searchwindowsserver/tip/Understanding-the-parameters-of-Windows-PowerShell-functions) <br>
 [PowerShell Function Parameters: A Beginner’s Guide](https://www.sharepointdiary.com/2021/02/powershell-function-parameters.html) <br>
 [PowerShell Function Examples with Parameters](https://powershellfaqs.com/powershell-function-examples-with-parameters/) - [[TOP]] <br>
 [Como validar um conjunto de argumentos](https://learn.microsoft.com/pt-br/powershell/scripting/developer/cmdlet/how-to-validate-an-argument-set?view=powershell-7.5) <br>
