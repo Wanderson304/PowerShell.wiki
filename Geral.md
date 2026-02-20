@@ -13,5 +13,5 @@ function Enviar-CtrlC { <br>
 } <br>
 
 function Forcar-Interrupcao { <br>
-    throw "Interrompido pelo usuário (simulação Ctrl+C)" v
-} v
+    throw "Interrompido pelo usuário (simulação Ctrl+C)" <br>
+} <br>
