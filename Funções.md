@@ -27,4 +27,8 @@
 [PowerShell Begin Process End Blocks Demystified](https://jeffbrown.tech/powershell-begin-process-end/)<br>
 [Advanced PowerShell Functions: Begin to Process to End](https://www.sapien.com/blog/2019/05/13/advanced-powershell-functions-begin-to-process-to-end/) <br>
 
+Exibir todas as vaariaveis em execução <br>
+Get-Variable <br>
 
+Exibir todas as funções carregadas <br>
+Get-ChildItem Function: <br>
